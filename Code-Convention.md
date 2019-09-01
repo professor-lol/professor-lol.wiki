@@ -14,3 +14,13 @@
 
 ## Domain
 - StringUtils.isEmpty() 사용하지 말기 : spring 의존성이 들어감
+
+## getter(), setter(param), find(param)
+- getter() 인자값 안들어가게
+- setter(param) 인자값 들어가게
+- get(param)대신, find(param) 사용하기
+ 
+
+## final
+- parameter에 final : public void method(final Type parameter)
+- 지역변수에 final
