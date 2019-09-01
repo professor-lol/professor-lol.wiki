@@ -11,3 +11,6 @@
 ## query 
 - setter 열기
 > model attribute에서 인식을 못할 것
+
+## Domain
+- StringUtils.isEmpty() 사용하지 말기 : spring 의존성이 들어감
