@@ -24,3 +24,6 @@
 ## final
 - parameter에 final : public void method(final Type parameter)
 - 지역변수에 final
+
+## Entity Id naming rule
+- Entity의 Id는 Entity의 이름을 붙이지 않고 Id만 사용한다.
